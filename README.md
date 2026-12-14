@@ -1,5 +1,8 @@
 # SkyrimNet d1-2B — epoch 2 LoRA baseline
 
+
+**[Hugging Face model card and adapter weights](https://huggingface.co/rhinos0608/skyrimnet-d1-2b)** - see the model card for downloads, loading instructions, benchmark results and limitations. This GitHub repository contains the training and reproducibility code.
+
 An experimental domain adaptation of [LiquidAI/d1-2B](https://huggingface.co/LiquidAI/d1-2B) for text-based SkyrimNet decision requests. This is an **adapter**, not a merged or standalone model. Original base weights are not redistributed. Training uses native decision slots and soft probability targets, not autoregressive SFT.
 
 ## Evaluation (fused backend)
