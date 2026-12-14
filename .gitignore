@@ -1,0 +1,12 @@
+dataset/
+base_model/
+model_memory/
+model_compat/
+vendor/
+run_*/
+__pycache__/
+*.safetensors
+*.pt
+*.log
+*.zip
+.env*

@@ -1,0 +1,58 @@
+{
+  "benchmark": {
+    "before": {
+      "requests": 154,
+      "evaluated": 294,
+      "accuracy": 0.7891156462585034,
+      "macro_family_accuracy": 0.815093537414966
+    },
+    "epoch1": {
+      "requests": 154,
+      "evaluated": 294,
+      "accuracy": 0.8299319727891157,
+      "macro_family_accuracy": 0.8416950113378684,
+      "validation": {
+        "tag": "epoch1",
+        "examples": 156,
+        "mean_ce": 1.4356606443149922,
+        "mode_match": 0.7051282051282052,
+        "elapsed_s": 92.12
+      }
+    },
+    "epoch2": {
+      "requests": 154,
+      "evaluated": 294,
+      "accuracy": 0.8435374149659864,
+      "macro_family_accuracy": 0.8424603174603175,
+      "validation": {
+        "tag": "epoch2",
+        "examples": 156,
+        "mean_ce": 1.4061412130458615,
+        "mode_match": 0.7371794871794872,
+        "elapsed_s": 92.47
+      }
+    }
+  },
+  "split_manifest": {
+    "input_unchanged": 1865,
+    "train": 1709,
+    "validation": 156,
+    "excluded_repaired": 69,
+    "excluded_quarantined": 169,
+    "train_id_sha256": "26be7ebde8c88aa1b6bf64f5e006d8c90f213f594820128c04d273f14d341358",
+    "val_id_sha256": "97af66947f10514b3a91945c1e0c3c6fb6ad360de3bfcf839e664a5a8652c7d5",
+    "seed": 140126,
+    "epochs": 3,
+    "accum": 4,
+    "rank": 16,
+    "lr": 6e-05,
+    "token_min": 151,
+    "token_max": 29217
+  },
+  "epoch": 2,
+  "global_step": 856,
+  "trainable_parameters": 8798208,
+  "base_model": "LiquidAI/d1-2B",
+  "base_weight_sha256": "b5e573687315e82ea80f4f7dd8d76b5cec3b6ee97e3509fd0493cfebb203719f",
+  "adapter_sha256": "45d74374b1c54ed69f93abebba5ac2fe06b6be8a2f7fd944a15e897653e2fa8c"
+}
